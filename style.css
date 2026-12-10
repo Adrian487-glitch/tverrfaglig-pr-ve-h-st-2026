@@ -68,6 +68,7 @@ a {
 a:hover {
   background-color: black;
   cursor: pointer;
+  color: white;
 }
 .welcome {
   text-align: center;

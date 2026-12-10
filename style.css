@@ -73,3 +73,11 @@ a:hover {
   text-align: center;
   margin-top: 400px;
 }
+.innlogget {
+  color: green;
+  font-weight: bold;
+}
+.ikke-innlogget {
+  color: red;
+  font-weight: bold;
+}
